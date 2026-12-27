@@ -1,0 +1,18 @@
+{
+  "request": [
+    2,
+    "m-103",
+    "StatusNotification",
+    {
+      "connectorId": 1,
+      "errorCode": "NoError",
+      "status": "Preparing",
+      "timestamp": "2026-12-26T10:15:00Z"
+    }
+  ],
+  "response": [
+    3,
+    "m-103",
+    {}
+  ]
+}

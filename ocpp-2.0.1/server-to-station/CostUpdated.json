@@ -1,0 +1,9 @@
+[
+  2,
+  "m-137",
+  "CostUpdated",
+  {
+    "totalCost": 12.5,
+    "transactionId": "example"
+  }
+]

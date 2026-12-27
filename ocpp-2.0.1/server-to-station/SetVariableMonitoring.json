@@ -1,0 +1,23 @@
+[
+  2,
+  "m-164",
+  "SetVariableMonitoring",
+  {
+    "setMonitoringData": [
+      {
+        "type": "UpperThreshold",
+        "value": 80,
+        "severity": 4,
+        "component": {
+          "name": "EVSE",
+          "evse": {
+            "id": 1
+          }
+        },
+        "variable": {
+          "name": "Temperature"
+        }
+      }
+    ]
+  }
+]

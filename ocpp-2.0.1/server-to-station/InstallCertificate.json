@@ -1,0 +1,9 @@
+[
+  2,
+  "m-152",
+  "InstallCertificate",
+  {
+    "certificateType": "CSMSRootCertificate",
+    "certificate": "-----BEGIN CERTIFICATE-----…"
+  }
+]

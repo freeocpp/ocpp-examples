@@ -1,0 +1,18 @@
+{
+  "request": [
+    2,
+    "m-121",
+    "TriggerMessage",
+    {
+      "requestedMessage": "MeterValues",
+      "connectorId": 1
+    }
+  ],
+  "response": [
+    3,
+    "m-121",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  2,
+  "m-138",
+  "CustomerInformation",
+  {
+    "report": true,
+    "clear": false,
+    "idToken": {
+      "idToken": "04A2B3C4",
+      "type": "ISO14443"
+    },
+    "requestId": 1
+  }
+]

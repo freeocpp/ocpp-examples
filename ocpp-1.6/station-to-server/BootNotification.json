@@ -1,0 +1,22 @@
+{
+  "request": [
+    2,
+    "m-101",
+    "BootNotification",
+    {
+      "chargePointVendor": "Vendor",
+      "chargePointModel": "DC-150",
+      "chargePointSerialNumber": "SN-0001",
+      "firmwareVersion": "1.6.0"
+    }
+  ],
+  "response": [
+    3,
+    "m-101",
+    {
+      "status": "Accepted",
+      "currentTime": "2026-12-26T10:15:00Z",
+      "interval": 300
+    }
+  ]
+}

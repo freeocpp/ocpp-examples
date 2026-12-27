@@ -1,0 +1,23 @@
+{
+  "request": [
+    2,
+    "m-107",
+    "StopTransaction",
+    {
+      "transactionId": 1822,
+      "idTag": "04A2B3C4D5",
+      "meterStop": 1291500,
+      "timestamp": "2026-12-26T10:57:00Z",
+      "reason": "EVDisconnected"
+    }
+  ],
+  "response": [
+    3,
+    "m-107",
+    {
+      "idTagInfo": {
+        "status": "Accepted"
+      }
+    }
+  ]
+}

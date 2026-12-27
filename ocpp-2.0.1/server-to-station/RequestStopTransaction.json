@@ -1,0 +1,8 @@
+[
+  2,
+  "m-155",
+  "RequestStopTransaction",
+  {
+    "transactionId": "example"
+  }
+]

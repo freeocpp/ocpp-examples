@@ -1,0 +1,31 @@
+{
+  "request": [
+    2,
+    "m-120",
+    "GetCompositeSchedule",
+    {
+      "connectorId": 1,
+      "duration": 3600,
+      "chargingRateUnit": "W"
+    }
+  ],
+  "response": [
+    3,
+    "m-120",
+    {
+      "status": "Accepted",
+      "connectorId": 1,
+      "scheduleStart": "2026-12-26T10:15:00Z",
+      "chargingSchedule": {
+        "duration": 3600,
+        "chargingRateUnit": "W",
+        "chargingSchedulePeriod": [
+          {
+            "startPeriod": 0,
+            "limit": 50000
+          }
+        ]
+      }
+    }
+  ]
+}

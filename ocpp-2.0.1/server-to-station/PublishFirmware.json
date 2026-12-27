@@ -1,0 +1,10 @@
+[
+  2,
+  "m-153",
+  "PublishFirmware",
+  {
+    "location": "https://…",
+    "checksum": "example",
+    "requestId": 1
+  }
+]

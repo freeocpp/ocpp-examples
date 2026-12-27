@@ -1,0 +1,15 @@
+[
+  2,
+  "m-160",
+  "SetDisplayMessage",
+  {
+    "message": {
+      "id": 1,
+      "priority": "NormalCycle",
+      "message": {
+        "format": "UTF8",
+        "content": "Hello"
+      }
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "request": [
+    2,
+    "m-110",
+    "FirmwareStatusNotification",
+    {
+      "status": "Installed"
+    }
+  ],
+  "response": [
+    3,
+    "m-110",
+    {}
+  ]
+}

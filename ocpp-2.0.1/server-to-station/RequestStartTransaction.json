@@ -1,0 +1,13 @@
+[
+  2,
+  "m-154",
+  "RequestStartTransaction",
+  {
+    "remoteStartId": 1,
+    "idToken": {
+      "idToken": "PANEL",
+      "type": "Central"
+    },
+    "evseId": 1
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "request": [
+    2,
+    "m-105",
+    "StartTransaction",
+    {
+      "connectorId": 1,
+      "idTag": "04A2B3C4D5",
+      "meterStart": 1250000,
+      "timestamp": "2026-12-26T10:15:00Z"
+    }
+  ],
+  "response": [
+    3,
+    "m-105",
+    {
+      "transactionId": 1822,
+      "idTagInfo": {
+        "status": "Accepted"
+      }
+    }
+  ]
+}

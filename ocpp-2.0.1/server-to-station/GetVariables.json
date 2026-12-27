@@ -1,0 +1,17 @@
+[
+  2,
+  "m-151",
+  "GetVariables",
+  {
+    "getVariableData": [
+      {
+        "component": {
+          "name": "OCPPCommCtrlr"
+        },
+        "variable": {
+          "name": "HeartbeatInterval"
+        }
+      }
+    ]
+  }
+]

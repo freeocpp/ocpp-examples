@@ -1,0 +1,18 @@
+{
+  "request": [
+    2,
+    "m-111",
+    "RemoteStartTransaction",
+    {
+      "connectorId": 1,
+      "idTag": "04A2B3C4D5"
+    }
+  ],
+  "response": [
+    3,
+    "m-111",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

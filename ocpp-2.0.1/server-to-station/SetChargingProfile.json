@@ -1,0 +1,27 @@
+[
+  2,
+  "m-159",
+  "SetChargingProfile",
+  {
+    "evseId": 0,
+    "chargingProfile": {
+      "id": 1,
+      "stackLevel": 0,
+      "chargingProfilePurpose": "ChargingStationMaxProfile",
+      "chargingProfileKind": "Absolute",
+      "chargingSchedule": [
+        {
+          "id": 1,
+          "startSchedule": "2027-01-01T00:00:00Z",
+          "chargingRateUnit": "A",
+          "chargingSchedulePeriod": [
+            {
+              "startPeriod": 0,
+              "limit": 16
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

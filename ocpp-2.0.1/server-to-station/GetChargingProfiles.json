@@ -1,0 +1,9 @@
+[
+  2,
+  "m-142",
+  "GetChargingProfiles",
+  {
+    "chargingProfile": {},
+    "requestId": 1
+  }
+]

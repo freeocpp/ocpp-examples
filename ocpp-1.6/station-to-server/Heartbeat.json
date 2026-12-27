@@ -1,0 +1,15 @@
+{
+  "request": [
+    2,
+    "m-102",
+    "Heartbeat",
+    {}
+  ],
+  "response": [
+    3,
+    "m-102",
+    {
+      "currentTime": "2026-12-26T10:15:00Z"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "request": [
+    2,
+    "m-129",
+    "UpdateFirmware",
+    {
+      "location": "ftp://files.example.com/firmware-1.6.1.bin",
+      "retrieveDate": "2026-12-26T10:57:00Z"
+    }
+  ],
+  "response": [
+    3,
+    "m-129",
+    {}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "request": [
+    2,
+    "m-106",
+    "MeterValues",
+    {
+      "connectorId": 1,
+      "transactionId": 1822,
+      "meterValue": [
+        {
+          "timestamp": "2026-12-26T10:15:00Z",
+          "sampledValue": [
+            {
+              "value": "1254200",
+              "measurand": "Energy.Active.Import.Register",
+              "unit": "Wh"
+            },
+            {
+              "value": "98.4",
+              "measurand": "Power.Active.Import",
+              "unit": "kW"
+            },
+            {
+              "value": "54",
+              "measurand": "SoC",
+              "unit": "Percent",
+              "location": "EV"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "response": [
+    3,
+    "m-106",
+    {}
+  ]
+}

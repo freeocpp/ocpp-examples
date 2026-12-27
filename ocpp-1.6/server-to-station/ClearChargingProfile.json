@@ -1,0 +1,17 @@
+{
+  "request": [
+    2,
+    "m-119",
+    "ClearChargingProfile",
+    {
+      "id": 1
+    }
+  ],
+  "response": [
+    3,
+    "m-119",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

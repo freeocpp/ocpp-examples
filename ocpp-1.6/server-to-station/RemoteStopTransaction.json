@@ -1,0 +1,17 @@
+{
+  "request": [
+    2,
+    "m-112",
+    "RemoteStopTransaction",
+    {
+      "transactionId": 1822
+    }
+  ],
+  "response": [
+    3,
+    "m-112",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

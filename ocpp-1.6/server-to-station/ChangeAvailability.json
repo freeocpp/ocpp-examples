@@ -1,0 +1,18 @@
+{
+  "request": [
+    2,
+    "m-115",
+    "ChangeAvailability",
+    {
+      "connectorId": 1,
+      "type": "Inoperative"
+    }
+  ],
+  "response": [
+    3,
+    "m-115",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

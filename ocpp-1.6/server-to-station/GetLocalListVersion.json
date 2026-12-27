@@ -1,0 +1,15 @@
+{
+  "request": [
+    2,
+    "m-123",
+    "GetLocalListVersion",
+    {}
+  ],
+  "response": [
+    3,
+    "m-123",
+    {
+      "listVersion": 3
+    }
+  ]
+}

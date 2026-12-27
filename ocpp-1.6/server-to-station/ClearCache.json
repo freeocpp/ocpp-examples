@@ -1,0 +1,15 @@
+{
+  "request": [
+    2,
+    "m-122",
+    "ClearCache",
+    {}
+  ],
+  "response": [
+    3,
+    "m-122",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

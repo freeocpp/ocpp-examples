@@ -1,0 +1,19 @@
+{
+  "request": [
+    2,
+    "m-104",
+    "Authorize",
+    {
+      "idTag": "04A2B3C4D5"
+    }
+  ],
+  "response": [
+    3,
+    "m-104",
+    {
+      "idTagInfo": {
+        "status": "Accepted"
+      }
+    }
+  ]
+}

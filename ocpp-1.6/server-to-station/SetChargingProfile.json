@@ -1,0 +1,32 @@
+{
+  "request": [
+    2,
+    "m-118",
+    "SetChargingProfile",
+    {
+      "connectorId": 1,
+      "csChargingProfiles": {
+        "chargingProfileId": 1,
+        "stackLevel": 0,
+        "chargingProfilePurpose": "TxDefaultProfile",
+        "chargingProfileKind": "Relative",
+        "chargingSchedule": {
+          "chargingRateUnit": "W",
+          "chargingSchedulePeriod": [
+            {
+              "startPeriod": 0,
+              "limit": 50000
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "response": [
+    3,
+    "m-118",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

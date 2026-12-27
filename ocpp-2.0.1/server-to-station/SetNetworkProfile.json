@@ -1,0 +1,16 @@
+[
+  2,
+  "m-163",
+  "SetNetworkProfile",
+  {
+    "configurationSlot": 2,
+    "connectionData": {
+      "ocppVersion": "OCPP20",
+      "ocppTransport": "JSON",
+      "ocppCsmsUrl": "wss://…",
+      "messageTimeout": 30,
+      "securityProfile": 2,
+      "ocppInterface": "Wired0"
+    }
+  }
+]

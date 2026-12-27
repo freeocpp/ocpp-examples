@@ -1,0 +1,12 @@
+[
+  2,
+  "m-147",
+  "GetLog",
+  {
+    "logType": "SecurityLog",
+    "log": {
+      "remoteLocation": "https://…"
+    },
+    "requestId": 1
+  }
+]

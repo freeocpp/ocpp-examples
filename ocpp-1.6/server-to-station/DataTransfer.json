@@ -1,0 +1,18 @@
+{
+  "request": [
+    2,
+    "m-127",
+    "DataTransfer",
+    {
+      "vendorId": "com.example",
+      "messageId": "Ping"
+    }
+  ],
+  "response": [
+    3,
+    "m-127",
+    {
+      "status": "UnknownVendorId"
+    }
+  ]
+}

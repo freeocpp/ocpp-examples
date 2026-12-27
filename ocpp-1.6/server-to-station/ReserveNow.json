@@ -1,0 +1,20 @@
+{
+  "request": [
+    2,
+    "m-125",
+    "ReserveNow",
+    {
+      "connectorId": 1,
+      "expiryDate": "2026-12-26T10:57:00Z",
+      "idTag": "04A2B3C4D5",
+      "reservationId": 7
+    }
+  ],
+  "response": [
+    3,
+    "m-125",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

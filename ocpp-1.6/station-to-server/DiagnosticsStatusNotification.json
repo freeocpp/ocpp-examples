@@ -1,0 +1,15 @@
+{
+  "request": [
+    2,
+    "m-109",
+    "DiagnosticsStatusNotification",
+    {
+      "status": "Uploaded"
+    }
+  ],
+  "response": [
+    3,
+    "m-109",
+    {}
+  ]
+}

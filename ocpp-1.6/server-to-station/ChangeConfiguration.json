@@ -1,0 +1,18 @@
+{
+  "request": [
+    2,
+    "m-117",
+    "ChangeConfiguration",
+    {
+      "key": "MeterValueSampleInterval",
+      "value": "30"
+    }
+  ],
+  "response": [
+    3,
+    "m-117",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

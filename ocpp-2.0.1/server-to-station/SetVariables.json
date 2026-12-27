@@ -1,0 +1,18 @@
+[
+  2,
+  "m-165",
+  "SetVariables",
+  {
+    "setVariableData": [
+      {
+        "component": {
+          "name": "OCPPCommCtrlr"
+        },
+        "variable": {
+          "name": "HeartbeatInterval"
+        },
+        "attributeValue": "300"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "request": [
+    2,
+    "m-114",
+    "Reset",
+    {
+      "type": "Soft"
+    }
+  ],
+  "response": [
+    3,
+    "m-114",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

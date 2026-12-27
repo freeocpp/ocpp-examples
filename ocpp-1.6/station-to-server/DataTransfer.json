@@ -1,0 +1,19 @@
+{
+  "request": [
+    2,
+    "m-108",
+    "DataTransfer",
+    {
+      "vendorId": "com.example",
+      "messageId": "Info",
+      "data": "{\"temperature\":31}"
+    }
+  ],
+  "response": [
+    3,
+    "m-108",
+    {
+      "status": "Accepted"
+    }
+  ]
+}

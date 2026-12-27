@@ -1,0 +1,13 @@
+[
+  2,
+  "m-140",
+  "DeleteCertificate",
+  {
+    "certificateHashData": {
+      "hashAlgorithm": "SHA256",
+      "issuerNameHash": "example",
+      "issuerKeyHash": "example",
+      "serialNumber": "example"
+    }
+  }
+]

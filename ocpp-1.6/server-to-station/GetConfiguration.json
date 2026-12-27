@@ -1,0 +1,32 @@
+{
+  "request": [
+    2,
+    "m-116",
+    "GetConfiguration",
+    {
+      "key": [
+        "HeartbeatInterval",
+        "MeterValueSampleInterval"
+      ]
+    }
+  ],
+  "response": [
+    3,
+    "m-116",
+    {
+      "configurationKey": [
+        {
+          "key": "HeartbeatInterval",
+          "readonly": false,
+          "value": "300"
+        },
+        {
+          "key": "MeterValueSampleInterval",
+          "readonly": false,
+          "value": "60"
+        }
+      ],
+      "unknownKey": []
+    }
+  ]
+}

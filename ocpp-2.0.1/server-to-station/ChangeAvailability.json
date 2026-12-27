@@ -1,0 +1,11 @@
+[
+  2,
+  "m-132",
+  "ChangeAvailability",
+  {
+    "operationalStatus": "Operative",
+    "evse": {
+      "id": 1
+    }
+  }
+]
