@@ -23,6 +23,13 @@ Ready-to-use OCPP messages for testing EV chargers and servers: OCPP 1.6 JSON re
 - [Log analyzer](https://freeocpp.com/en/ocpp-log-analyzer/): paste a station log and find errors and dropped sessions
 - [FreeOCPP](https://freeocpp.com/en/): free cloud OCPP 1.6J server for up to 25 stations
 
+## Guides
+
+- [How to test a charger with a free OCPP server](https://freeocpp.com/en/docs/test-ocpp-charger-free/)
+- [Payment terminal on an EV charger](https://freeocpp.com/en/docs/ev-charger-payment-terminal/)
+- [Is a free OCPP server really free?](https://freeocpp.com/en/docs/is-free-ocpp-server-really-free/)
+- [What changes in OCPP 2.0.1](https://freeocpp.com/en/docs/ocpp-2-0-1/)
+
 These examples are maintained by FreeOCPP. The server itself is not open source and its code is not in this repository.
 
 ## Corrections
